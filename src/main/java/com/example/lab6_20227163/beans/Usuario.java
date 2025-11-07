@@ -1,12 +1,14 @@
 package com.example.lab6_20227163.beans;
 
+import java.sql.Timestamp;
+
 public class Usuario {
     private int idUsuario;
     private String nombres;
     private String apellidos;
     private String email;
-    private String passwordHash;
-    private String estado; // ACTIVO, BLOQUEADO
+    private Timestamp creadoEn;
+    private Timestamp actualizadoEn;
 
     public int getIdUsuario() { return idUsuario; }
     public void setIdUsuario(int idUsuario) { this.idUsuario = idUsuario; }
@@ -16,10 +18,10 @@ public class Usuario {
     public void setApellidos(String apellidos) { this.apellidos = apellidos; }
     public String getEmail() { return email; }
     public void setEmail(String email) { this.email = email; }
-    public String getPasswordHash() { return passwordHash; }
-    public void setPasswordHash(String passwordHash) { this.passwordHash = passwordHash; }
-    public String getEstado() { return estado; }
-    public void setEstado(String estado) { this.estado = estado; }
+    public Timestamp getCreadoEn() { return creadoEn; }
+    public void setCreadoEn(Timestamp creadoEn) { this.creadoEn = creadoEn; }
+    public Timestamp getActualizadoEn() { return actualizadoEn; }
+    public void setActualizadoEn(Timestamp actualizadoEn) { this.actualizadoEn = actualizadoEn; }
 }
 
 

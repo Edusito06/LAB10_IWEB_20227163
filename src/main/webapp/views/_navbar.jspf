@@ -1,17 +1,8 @@
 <div style="background:#333;color:#fff;padding:10px;display:flex;gap:20px;align-items:center;">
-  <div style="font-weight:bold;">Tienda - 
-    <%
-      com.example.lab6_20227163.beans.Usuario u = (com.example.lab6_20227163.beans.Usuario) session.getAttribute("usuario");
-      out.print(u != null ? u.getNombres() : "Invitado");
-    %>
-  </div>
-  <a href="<%=request.getContextPath()%>/productos" style="color:#fff;">Productos</a>
-  <a href="<%=request.getContextPath()%>/carrito" style="color:#fff;">Carrito</a>
-  <div style="margin-left:auto">
-    <% if (session.getAttribute("usuario") != null) { %>
-      <a href="<%=request.getContextPath()%>/logout" style="color:#fff;">Cerrar sesion</a>
-    <% } %>
-  </div>
+  <div style="font-weight:bold;">Sistema de Eventos</div>
+  <a href="<%=request.getContextPath()%>/eventos" style="color:#fff;">Eventos</a>
+  <a href="<%=request.getContextPath()%>/tickets" style="color:#fff;">Tickets</a>
+  <a href="<%=request.getContextPath()%>/reservas" style="color:#fff;">Reservas</a>
 </div>
 
 
